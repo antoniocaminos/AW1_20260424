@@ -1,0 +1,151 @@
+* {
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+/* Estilos de fuentes */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    padding: 20px;
+}/* Estilo para los íconos de Font Awesome */
+i {
+    margin-right: 10px;
+    color: #007bff;
+}
+
+/* Botón combinado con ícono */
+.btn-primario {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-primario i {
+    color: white; /* Cambiamos el color del ícono dentro del botón */
+}
+/* Estilos para el Box Model */
+.caja-ejemplo {
+    border: 5px solid #333;
+    padding: 20px;
+    margin: 20px;
+    background-color: #f4f4f4;
+    font-family: sans-serif;
+}
+
+/* Estilos para Botones */
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.btn-primario {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-primario:hover {
+    background-color: #0056b3;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid #007bff;
+    color: #007bff;
+}
+
+/* Estilos para la Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+}
+
+.cabecera {
+    background-color: #333;
+}
+
+/* Clases del Arcoíris */
+.rojo { background-color: #FF0000; }
+.naranja { background-color: #FF7F00; }
+.amarillo { background-color: #FFFF00; color: black; text-shadow: none; }
+.verde { background-color: #00FF00; color: black; text-shadow: none; }
+.azul { background-color: #0000FF; }
+.anil { background-color: #4B0082; }
+.violeta { background-color: #9400D3; }
+
+/* Estilos para visualizar el Box Model */
+
+.margin {
+    background-color: #f9cb9c; /* Color naranja suave (típico del inspector de Chrome) */
+    padding: 20px;            /* Este padding simula visualmente el margen exterior */
+    border: 1px dashed #e69138;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.margin::before {
+    content: "MARGIN";
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.border {
+    background-color: #ffe599; /* Color amarillento para el borde */
+    padding: 20px;            /* Espacio para que se vea el "grosor" del borde */
+    border: 5px solid #f1c232; /* El borde real */
+}
+
+.border::before {
+    content: "BORDER";
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.padding {
+    background-color: #b6d7a8; /* Color verde (típico del padding en devtools) */
+    padding: 20px;
+}
+
+.padding::before {
+    content: "PADDING";
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.content {
+    background-color: #9fc5e8; /* Color azul para el contenido */
+    border: 1px solid #3f78ad;
+    padding: 40px;
+    min-height: 50px;
+}
+
+.content::before {
+    content: "CONTENT / ELEMENT";
+    display: block;
+    font-weight: bold;
+}
